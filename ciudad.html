@@ -6,74 +6,144 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Giovanni City</title>
-     <link rel="stylesheet" href="css/estilos.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body>
 
     <header>
-        <h1>Giovanni City</h1>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
 
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="ciudad.html">Ciudad</a></li>
-                <li><a href="lugares.html">Lugares</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>
+                <a class="navbar-brand" href="index.html">Giovanni City</a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="ciudad.html">Ciudad</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="lugares.html">Lugares</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
         </nav>
     </header>
 
-    <main>
+    <main class="container my-5">
 
-        <section id="ciudad">
-            <h2>Conocé nuestra ciudad</h2>
+        <h2 class="text-center mb-4">Conocé nuestra ciudad</h2>
 
-            <article>
-                <h3>Historia</h3>
-                <p>Nació en 1925 como un pequeño pueblo de pescadores en la costa sur de Buenos Aires y, con los años, fue creciendo hasta convertirse en un destino turístico.</p>
-            </article>
+        <div class="row g-4">
 
-            <article>
-                <h3>Identidad y características principales</h3>
-                <p>Se caracteriza por ser una ciudad costera, tranquila y familiar, donde el mar y la naturaleza son parte de la vida cotidiana. Sus habitantes mantienen las tradiciones de la pesca y la cultura playera. Además, durante el verano recibe turistas de distintos puntos del país.</p>
-            </article>
+            <div class="col-12 col-md-6">
+                <article class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Historia</h3>
 
-            <article>
-                <h3>Barrios y costumbres</h3>
-                <p>Cuenta con distintos barrios, como el Centro, Playa Norte y Los Médanos, donde predominan las casas bajas y las calles tranquilas. Sus habitantes tienen la costumbre de juntarse a tomar mate frente al mar, salir a pescar y disfrutar de los atardeceres.</p>
+                        <p class="card-text">
+                            Nació en 1925 como un pequeño pueblo de pescadores
+                            en la costa sur de Buenos Aires y, con los años,
+                            fue creciendo hasta convertirse en un destino turístico.
+                        </p>
+                    </div>
+                </article>
+            </div>
 
-                <h3>Barrios de Giovanni City</h3>
-                <ul>
-                    <li>Centro</li>
-                    <li>Playa Norte</li>
-                    <li>Los Médanos</li>
-                </ul>
-            </article>
+            <div class="col-12 col-md-6">
+                <article class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title">Identidad y características principales</h3>
 
+                        <p class="card-text">
+                            Se caracteriza por ser una ciudad costera,
+                            tranquila y familiar, donde el mar y la naturaleza
+                            son parte de la vida cotidiana. Sus habitantes
+                            mantienen las tradiciones de la pesca y la cultura
+                            playera. Además, durante el verano recibe turistas
+                            de distintos puntos del país.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-12">
+                <article class="card">
+                    <div class="card-body">
+                        <h3 class="card-title">Barrios y costumbres</h3>
+
+                        <p class="card-text">
+                            Cuenta con distintos barrios, como el Centro,
+                            Playa Norte y Los Médanos, donde predominan las
+                            casas bajas y las calles tranquilas. Sus habitantes
+                            tienen la costumbre de juntarse a tomar mate frente
+                            al mar, salir a pescar y disfrutar de los atardeceres.
+                        </p>
+
+                        <h4>Barrios de Giovanni City</h4>
+
+                        <ul>
+                            <li>Centro</li>
+                            <li>Playa Norte</li>
+                            <li>Los Médanos</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+
+        <section class="my-5">
             <h3>Datos de la ciudad</h3>
 
-            <dl>
-                <dt>Población</dt>
-                <dd>18.500 habitantes aproximadamente.</dd>
+            <div class="card">
+                <div class="card-body">
 
-                <dt>Año de fundación</dt>
-                <dd>1925.</dd>
+                    <dl>
+                        <dt>Población</dt>
+                        <dd>18.500 habitantes aproximadamente.</dd>
 
-                <dt>Clima</dt>
-                <dd>Templado oceánico, con veranos cálidos e inviernos frescos y ventosos.</dd>
+                        <dt>Año de fundación</dt>
+                        <dd>1925.</dd>
 
-                <dt>Gentilicio</dt>
-                <dd>Giovannense.</dd>
-            </dl>
+                        <dt>Clima</dt>
+                        <dd>Templado oceánico, con veranos cálidos e inviernos frescos y ventosos.</dd>
 
+                        <dt>Gentilicio</dt>
+                        <dd>Giovannense.</dd>
+                    </dl>
+
+                </div>
+            </div>
         </section>
 
     </main>
 
-    <footer>
+    <footer class="text-center py-3">
         <p><small>&copy; 2026 Giovanni City. Todos los derechos reservados.</small></p>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
