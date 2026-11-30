@@ -1,0 +1,116 @@
+/* Colores */
+:root {
+    --azul: #1b4965;
+    --celeste: #247ba0;
+    --naranja: #e07a35;
+    --fondo: #f2f6f8;
+    --blanco: #ffffff;
+    --texto: #222222;
+}
+
+/* General */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Century Gothic', 'Montserrat', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: var(--fondo);
+    color: var(--texto);
+}
+
+/* titulo */
+h1 {
+    font-size: 36px;
+    color: var(--azul);
+}
+
+h2 {
+    font-size: 28px;
+    color: var(--celeste);
+}
+
+h3 {
+    font-size: 22px;
+    color: var(--naranja);
+}
+
+/* encabezado */
+header {
+    background-color: var(--azul);
+    color: var(--blanco);
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: var(--blanco);
+}
+
+/* Menu */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: var(--naranja);
+}
+
+/* contenido */
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+section {
+    background-color: var(--blanco);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+/* img */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* formulario */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: var(--azul);
+    color: var(--blanco);
+    padding: 10px;
+    border: none;
+}
+
+button:hover {
+    background-color: var(--celeste);
+}
+
+/* pie */
+footer {
+    background-color: var(--azul);
+    color: var(--blanco);
+    text-align: center;
+    padding: 20px;
+}
